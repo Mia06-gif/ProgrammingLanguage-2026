@@ -1,10 +1,7 @@
 public class Exercises {
     // Task 1 (warm up). true when n is even.
     public static boolean isEven(int n) {
-        if(n % 2 == 0) {
-            return true;
-        }
-        else return false; // TODO
+        return n % 2 == 0;
     }
 
     // Task 2. The largest of three numbers.
@@ -16,7 +13,7 @@ public class Exercises {
         if (c > max){
             max = c;
         }
-        return max; // TODO
+        return max;
     }
 
     // Task 3. 1 to 5 gives "working day", 6 and 7 give "weekend",
@@ -37,7 +34,7 @@ public class Exercises {
             sum = sum + i;
             sum += i;
         }
-        return 0; // TODO
+        return 0;
     }
 
     // Task 5. How many digits the number has. n is never negative. countDigits(0) is 1.
@@ -47,12 +44,17 @@ public class Exercises {
             n = n / 10;
             digits++;
         }
-        return digits; // TODO
+        return digits;
     }
 
     // Task 6. The sum of all elements. An empty array gives 0.
     public static int sum(int[] values) {
-        return 0; // TODO
+        int total = 0;
+         for(int value : values)
+         {
+             total += value;
+         }
+        return total;
     }
 
     // Task 7. The largest element. The array has at least one element.
@@ -70,7 +72,16 @@ public class Exercises {
 
     // Task 8. How many elements are even.
     public static int countEvens(int[] values) {
-        return 0; // TODO
+        int count = 0;
+
+        for (int value : values)
+        {
+            if(value % 2 == 0)
+            {
+                count++;
+            }
+        }
+        return count; // TODO
     }
 
     // Task 9. A NEW array with the same elements in reverse order.
@@ -91,16 +102,32 @@ public class Exercises {
 
     }
 
-    // Stretch A. The second largest value. The array holds at least two different values.
+    // Stretch A. The second-largest value. The array holds at least two different values.
     // Example: {4, 9, 9, 7} gives 7.
     public static int secondLargest(int[] values) {
-        return 0; // TODO
+        int largest = values[0];
+        int second = Integer.MIN_VALUE;
+
+        for (int value : values)
+        {
+            if (value > largest)
+            {
+                second = largest;
+                largest = value;
+            }
+            else if (value > second && value < largest)
+            {
+                second = value;
+            }
+        }
+        return second;
     }
 
     // Stretch B. The first n rows of Pascal's triangle as a jagged array.
     // Row 0 is {1}, row 1 is {1, 1}, row 2 is {1, 2, 1}, row 3 is {1, 3, 3, 1}.
     // Each inner number is the sum of the two numbers above it.
     public static int[][] pascal(int n) {
+
         return new int[0][]; // TODO
     }
 }
