@@ -1,4 +1,4 @@
-package week03.src.main;
+package week03;
 
 // Helper methods that work on a shelf: an array of books in which some places may be empty (null).
 // Task 4: make CatalogToolsTest green.

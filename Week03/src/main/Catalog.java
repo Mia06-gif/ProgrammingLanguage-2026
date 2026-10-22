@@ -1,4 +1,4 @@
-package week03.src.main;
+package week03;
 
 // Task 5. The first runnable program of the Book Review Platform.
 // Optional program argument: a genre, for example  Classic
