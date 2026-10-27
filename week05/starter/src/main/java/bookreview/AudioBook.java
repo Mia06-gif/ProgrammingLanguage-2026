@@ -27,10 +27,4 @@ public class AudioBook extends Book {
         return minutes + " min";
     }
 
-
-    // TODO: a private field for the minutes
-
-    // TODO: override format() so that it returns "audio"
-    // TODO: override sizeInfo() so that it returns for example "1260 min"
-    // Do not forget @Override.
 }
