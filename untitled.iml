@@ -6,6 +6,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Class02" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week03/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/week03/solution/week03/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week03/solution/week03/src/test/java" isTestSource="true" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
