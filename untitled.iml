@@ -8,6 +8,9 @@
       <sourceFolder url="file://$MODULE_DIR$/week03/src/test/java" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/week03/solution/week03/src/main/java" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week03/solution/week03/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/week01/solution" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week01/starter" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/week02/solution/week02/src/test/java" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/week04/src/main/java/bookreview" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/week04/src/test/java" isTestSource="true" />
     </content>
